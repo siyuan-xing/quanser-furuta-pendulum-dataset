@@ -2,7 +2,7 @@
 
 Experimental data from a **Quanser QUBE-Servo 3 rotary inverted (Furuta) pendulum**, collected for data-driven modeling and system identification. The motor arm was driven with four types of input (sine, square, random, and impulse) while the arm and pendulum angles were recorded at 1 kHz. The runs cover small swings, large swings, and the pendulum going fully **over the top** (up to 4 net turns).
 
-**Version 1.0 (November 2026)**: 59 accepted runs, 20 s each, 1 kHz.
+**Version 1.0 (December 2026)**: 59 accepted runs, 20 s each, 1 kHz.
 
 ![Pendulum phase portrait of all 59 runs](figures/pendulum_phase_portrait_all.png)
 
@@ -377,6 +377,6 @@ Collection needs MATLAB, Simulink, QUARC, and a QUBE-Servo 3. Processing and the
 ## Authors and acknowledgments
 
 **Samuel Nuno** and **Tim Webb**, Mechanical Engineering, California Polytechnic State University, San Luis Obispo.
-Advisors: **Dr. Siyuan (Simon) Xing** and **Brendon LASTNAME**.
+Advisors: **Dr. Siyuan (Simon) Xing** and **Dr. Brendon Anderson**.
 
 *License and citation information to be added.*
